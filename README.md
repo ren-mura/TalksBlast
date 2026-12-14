@@ -1,10 +1,10 @@
 # TalksBlast
 
-[![GitHub last commit](https://img.shields.io/github/last-commit/KamiKeys/TalksBlast.svg)]()
-[![GitHub issues](https://img.shields.io/github/issues/KamiKeys/TalksBlast.svg)]()
-[![GitHub stars](https://img.shields.io/github/stars/KamiKeys/TalksBlast.svg)]()
-[![GitHub forks](https://img.shields.io/github/forks/KamiKeys/TalksBlast.svg)](https://github.com/KamiKeys/TalksBlast/network)
-[![GitHub license](https://img.shields.io/github/license/KamiKeys/TalksBlast.svg)](LICENSE)  
+[![GitHub last commit](https://img.shields.io/github/last-commit/ren-mura/TalksBlast.svg)]()
+[![GitHub issues](https://img.shields.io/github/issues/ren-mura/TalksBlast.svg)]()
+[![GitHub stars](https://img.shields.io/github/stars/ren-mura/TalksBlast.svg)]()
+[![GitHub forks](https://img.shields.io/github/forks/ren-mura/TalksBlast.svg)](https://github.com/ren-mura/TalksBlast/network)
+[![GitHub license](https://img.shields.io/github/license/ren-mura/TalksBlast.svg)](LICENSE)  
 
 ---
 
